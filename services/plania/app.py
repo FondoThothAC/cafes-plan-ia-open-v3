@@ -138,8 +138,8 @@ def save_project_data():
         logger.error(f"Error saving project data: {e}")
         return jsonify({"success": False, "error": str(e)}), 500
 
-@app.route('/api/project/get', methods=['GET'])
-def get_project_data():
+@app.route('/api/agent/projects/<int:project_id>', methods=['GET'])
+def get_project_api(project_id):
     """
     Obtiene todos los datos de un proyecto.
     """
@@ -156,8 +156,8 @@ def get_project_data():
     except Exception as e:
         return jsonify({"success": False, "error": str(e)}), 500
 
-@app.route('/api/projects/list', methods=['POST'])
-def list_projects_data():
+@app.route('/api/agent/projects/list', methods=['POST'])
+def list_projects_api():
     """
     Lista los proyectos de un usuario (unificación de arquitectura).
     """
@@ -252,7 +252,7 @@ def upload_ocr_file():
         logger.error(f"Error en OCR Upload: {e}")
         return jsonify({"success": False, "error": str(e)}), 500
 
-@app.route('/api/audit/logs', methods=['GET'])
+@app.route('/api/agent/audit/logs', methods=['GET'])
 def get_audit_logs():
     """
     Obtiene los logs de auditoría (para panel admin).
@@ -293,8 +293,8 @@ def get_finbert():
             return None
     return _finbert_pipeline
 
-@app.route('/api/analyze-sentiment', methods=['POST'])
-def analyze_sentiment():
+@app.route('/api/agent/analyze/<int:project_id>', methods=['POST'])
+def analyze_project_api(project_id):
     """
     Analiza el sentimiento financiero de textos usando FinBERT.
     Body: { "texts": ["texto1", "texto2", ...] }

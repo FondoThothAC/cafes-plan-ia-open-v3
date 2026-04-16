@@ -36,7 +36,7 @@ const OPENCLAW_HOST = process.env.OPENCLAW_HOST || 'http://host.docker.internal:
 const AI_BACKEND = 'ollama';
 const AI_HOST = OLLAMA_HOST;
 
-const DEFAULT_MODEL = process.env.OLLAMA_MODEL || 'gemma4:e4b';
+const DEFAULT_MODEL = process.env.OLLAMA_MODEL || 'gemma3:4b';
 
 // Service hosts
 const MOLTBOT_CONTAINER = 'http://ai-moltbot:8080';
@@ -98,6 +98,8 @@ const PLANIA_PYTHON_HOST = 'http://plania-python:5000';
 
 app.all('/api/agent/*', async (req, res) => {
     try {
+        // Remove /api/agent prefix when forwarding to Bob Agent if mismatch exists
+        // But Bob Agent app.py routes should be updated to match /api/agent/ instead.
         const path = req.originalUrl;
         console.log(`🤖 Proxying agent request: ${path}`);
 
