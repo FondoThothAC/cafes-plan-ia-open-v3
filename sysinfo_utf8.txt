@@ -1,0 +1,71 @@
+﻿
+Nombre de host:                            DESKTOP-RNSR3FT
+Nombre del sistema operativo:              Microsoft Windows 11 Pro for Workstations
+Versión del sistema operativo:             10.0.26200 N/D Compilación 26200
+Fabricante del sistema operativo:          Microsoft Corporation
+Configuración del sistema operativo:       Estación de trabajo independiente
+Tipo de compilación del sistema operativo: Multiprocessor Free
+Propietario registrado:                    HP
+Organización registrada:                   HP Inc.
+Id. del producto:                          00391-52116-82635-AAOEM
+Fecha de instalación original:             26/08/2025, 05:07:18 p. m.
+Tiempo de arranque del sistema:            11/03/2026, 10:28:38 a. m.
+Fabricante del sistema:                    HP
+Modelo del sistema:                        HP Z4 G5 Workstation Desktop PC
+Tipo de sistema:                           x64-based PC
+Procesadores:                              1 Procesadores instalados.
+                                           [01]: Intel64 Family 6 Model 143 Stepping 8 GenuineIntel ~2112 Mhz
+Versión del BIOS:                          HP U61 Ver. 01.02.30, 19/09/2025
+Directorio de Windows:                     C:\Windows
+Directorio de sistema:                     C:\Windows\system32
+Dispositivo de arranque:                   \Device\HarddiskVolume1
+Configuración regional del sistema:        es-mx;Español (México)
+Idioma de entrada:                         es-mx;Español (México)
+Zona horaria:                              (UTC-07:00) Arizona
+Memoria física total:                      114,327 MB
+Memoria física disponible:                 73,060 MB
+Memoria virtual: tamaño máximo:            121,495 MB
+Memoria virtual: disponible:               64,794 MB
+Memoria virtual: en uso:                   56,701 MB
+Ubicaciones de archivos de página:         C:\pagefile.sys
+Dominio:                                   WORKGROUP
+Servidor de inicio de sesión:              \\DESKTOP-RNSR3FT
+Revisiones:                                4 revisión(es) instaladas.
+                                           [01]: KB5066128
+                                           [02]: KB5054156
+                                           [03]: KB5079473
+                                           [04]: KB5083532
+Tarjetas de red:                           2 Tarjetas de interfaz de red instaladas.
+                                           [01]: Intel(R) Ethernet Connection (17) I219-LM
+                                                 Nombre de conexión: Ethernet
+                                                 DHCP habilitado:    Sí
+                                                 Servidor DHCP:      148.225.1.9
+                                                 Direcciones IP
+                                                 [01]: 148.225.41.230
+                                                 [02]: fe80::cf55:f636:76c1:ba8c
+                                           [02]: Wintun Userspace Tunnel
+                                                 Nombre de conexión: Tailscale
+                                                 DHCP habilitado:    No
+                                                 Direcciones IP
+                                                 [01]: 169.254.83.107
+                                                 [02]: fe80::b6be:6a01:9564:b17e
+Seguridad basada en virtualización:        Estado: En ejecución
+                                           Propiedades de seguridad requeridas:
+                                                 Compatibilidad con la virtualización base
+                                           Propiedades de seguridad disponibles:
+                                                 Compatibilidad con la virtualización base
+                                                 Arranque seguro
+                                                 Protección de DMA
+                                                 Código UEFI de solo lectura
+                                                 SMM Security Mitigations 1.0
+                                                 Control de ejecución basado en el modo
+                                                 Virtualización de APIC
+                                           Services Configured:
+                                                 Integridad del código reforzada por el hipervisor
+                                           Services Running:
+                                                 Integridad del código reforzada por el hipervisor
+                                                 Traducción de paginación aplicada por hipervisor
+                                           App Control for Business policy: Forzado
+                                           App Control for Business user mode policy: Desactivado
+                                           Características de seguridad habilitadas:
+Requisitos Hyper-V:                        Se detectó un hipervisor. No se mostrarán las características necesarias para Hyper-V.

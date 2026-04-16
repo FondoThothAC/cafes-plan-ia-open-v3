@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "skills": {
+    "beancount-skill": {
+      "version": "0.1.0",
+      "installedAt": 1772662655592
+    },
+    "agent-memory": {
+      "version": "1.0.0",
+      "installedAt": 1772662676572
+    },
+    "web-search-free": {
+      "version": "1.0.1",
+      "installedAt": 1772663329402
+    }
+  }
+}
