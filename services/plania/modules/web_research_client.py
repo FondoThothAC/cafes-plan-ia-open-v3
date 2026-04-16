@@ -27,7 +27,7 @@ class WebResearchClient:
             self.base_url = base_url
         else:
             # Default to env var (Docker) or localhost (local dev)
-            self.base_url = os.getenv("WEBSCRAPER_URL", "http://localhost:3005")
+            self.base_url = os.getenv("WEBSCRAPER_URL", "http://moltbot:8080")
     
     def _post(self, endpoint: str, data: Dict[str, Any]) -> Dict[str, Any]:
         """Helper para peticiones POST seguras."""

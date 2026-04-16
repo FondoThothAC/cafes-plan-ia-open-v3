@@ -133,9 +133,11 @@ services:
       - DB_NAME=plania
       - LOOP_MODE=true
       - OLLAMA_HOST=http://host.docker.internal:11434
-      - OLLAMA_MODEL=gemma4:e4b
+      - OLLAMA_MODEL=gemma3:4b
     depends_on:
       - mysql-db
+    volumes:
+      - ./services/plania:/app
     ports:
       - "5000:5000"
     networks:

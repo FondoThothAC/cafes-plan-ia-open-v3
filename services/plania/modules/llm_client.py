@@ -19,7 +19,7 @@ class LLMClient:
     Cliente para conectar con Ollama o servidores compatibles con OpenAI API.
     """
     
-    def __init__(self, base_url: str = "http://host.docker.internal:11434", model: str = "gemma4:e4b"):
+    def __init__(self, base_url: str = "http://host.docker.internal:11434", model: str = "gemma3:4b"):
         """
         Inicializa el cliente LLM.
         
